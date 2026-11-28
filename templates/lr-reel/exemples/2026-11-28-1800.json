@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":24,
+"hook":{"big":"Fuir au Canada… et finir chez l'ICE","sub":"Des familles haïtiennes de Springfield (Ohio)"},
+"screens":[
+{"k":"APRÈS LA FIN DU TPS","big":"Cap sur le Canada","txt":"Des Haïtiens de Springfield, Ohio, ont tenté de demander l'asile à la frontière canadienne."},
+{"k":"LE CHIFFRE","big":"Plus de 1 300","txt":"Personnes refoulées à la frontière nord entre le 1er janvier et le 16 novembre, selon le New York Times."},
+{"k":"LA RÈGLE","big":"Pays tiers sûr","txt":"Cet accord impose de demander l'asile dans le premier pays d'arrivée : ici, les États-Unis."},
+{"k":"ET ENSUITE ?","big":"Remis à l'ICE","txt":"Refoulés, ils sont remis aux autorités américaines, prévient une avocate. Des familles sont séparées."}],
+"final":{"q":"Pour les Haïtiens sans TPS, le Canada devrait…","opts":["Ouvrir sa frontière","Appliquer l'accord","Décider au cas par cas"],"suite":false}}

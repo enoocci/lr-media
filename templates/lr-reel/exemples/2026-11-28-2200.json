@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":55,
+"hook":{"big":"Élections : dernier délai lundi","sub":"Les candidats ont jusqu'au 30 novembre"},
+"screens":[
+{"k":"LUNDI 30 NOVEMBRE","big":"Date limite","txt":"Les candidats à la présidence et aux législatives doivent déposer leurs pièces au CEP."},
+{"k":"À LA PRÉSIDENCE","big":"33 inscrits","txt":"Dont 3 femmes, après la clôture des inscriptions en ligne le 15 novembre."},
+{"k":"LES ÉLECTEURS","big":"Près d'1 million","txt":"D'inscrits sur les listes électorales, dans un pays de près de 12 millions d'habitants."},
+{"k":"LE CALENDRIER","big":"18 juillet 2027","txt":"Date prévue du premier tour. Le second tour est fixé au 4 octobre 2027."}],
+"final":{"q":"Selon vous, ces élections auront lieu…","opts":["À la date prévue","Avec du retard","Pas en 2027"],"suite":true}}

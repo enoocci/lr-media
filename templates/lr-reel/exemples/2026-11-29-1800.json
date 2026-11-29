@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":110,
+"hook":{"big":"Asile en attente ? L'ICE peut quand même arrêter","sub":"Le cas d'une doctorante de Princeton"},
+"screens":[
+{"k":"À L'AÉROPORT","big":"Arrêtée le 19 nov.","txt":"Eva Yi Xie, 24 ans, doctorante à Princeton, a été arrêtée par l'ICE à l'aéroport Reagan de Washington."},
+{"k":"LE MESSAGE DU DHS","big":"« Pas un statut légal »","txt":"Pour le DHS, une demande en attente ne donne pas de statut légal aux États-Unis. Elle est restée après 2016."},
+{"k":"SON DOSSIER","big":"Audience en 2028","txt":"Selon son avocate, elle a demandé l'asile. Son rendez-vous au tribunal de l'immigration est prévu début 2028."},
+{"k":"LA JUSTICE","big":"Expulsion bloquée","txt":"Un juge fédéral a interdit de la transférer hors de son district en Virginie, le temps d'examiner son recours."}],
+"final":{"q":"Une demande d'asile en cours devrait…","opts":["Protéger de l'arrestation","Ne rien changer","Dépendre du dossier"],"suite":false}}

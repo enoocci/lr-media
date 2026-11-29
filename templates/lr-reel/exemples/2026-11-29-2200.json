@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":18,
+"hook":{"big":"Guerre des drones : plus de 1 000 par nuit","sub":"Russie et Ukraine, nuit du 28 au 29 novembre"},
+"screens":[
+{"k":"CÔTÉ RUSSE","big":"1 017 drones","txt":"Moscou affirme avoir abattu 1 017 drones ukrainiens cette nuit, au-dessus de 19 régions et de la Crimée."},
+{"k":"DEUX NUITS DE SUITE","big":"1 246 la veille","txt":"La nuit précédente, Moscou parlait déjà de 1 246 drones : un des chiffres les plus élevés depuis le début de la guerre."},
+{"k":"CÔTÉ UKRAINIEN","big":"140 drones russes","txt":"Selon l'armée de l'air ukrainienne, 101 ont été abattus. Les frappes russes ont fait au moins 3 morts."},
+{"k":"ET LA PAIX ?","big":"Les pourparlers continuent","txt":"Les deux pays négocient via les États-Unis, mais les attaques aériennes se sont intensifiées ces derniers mois."}],
+"final":{"q":"Selon vous, cette guerre des drones va…","opts":["Forcer un cessez-le-feu","Durer encore longtemps","S'étendre"],"suite":false}}

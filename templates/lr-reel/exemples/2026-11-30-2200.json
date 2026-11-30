@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":60,
+"hook":{"big":"Expulsable pour ses opinions ?","sub":"Un chercheur de Georgetown perd devant le juge"},
+"screens":[
+{"k":"LE VERDICT","big":"Expulsable","txt":"Samedi 28 nov., un juge de l'immigration a estimé que Badar Khan Suri, chercheur indien à Georgetown, peut être expulsé."},
+{"k":"POURQUOI ?","big":"Visa annulé","txt":"En mars 2025, Marco Rubio a annulé son visa : sa présence nuirait à la politique étrangère américaine, selon l'administration."},
+{"k":"SA DÉFENSE","big":"Liberté d'expression","txt":"Il critiquait la guerre à Gaza en ligne. Ses avocats jugent inconstitutionnelle la loi utilisée contre lui."},
+{"k":"ET MAINTENANT ?","big":"Appel avant le 28 déc.","txt":"Il peut saisir la Commission d'appel de l'immigration (BIA). Pour l'instant, il reste libre en Virginie."}],
+"final":{"q":"Critiquer un pays étranger en ligne devrait…","opts":["Être protégé","Pouvoir coûter un visa","Dépendre des propos"],"suite":false}}

@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":30,
+"hook":{"big":"Élections : c'est le dernier jour","sub":"Les candidats déposent leurs pièces au CEP ce lundi"},
+"screens":[
+{"k":"LUNDI 30 NOVEMBRE","big":"Date limite","txt":"Présidence et législatives : les dossiers doivent être au CEP ce soir. Pas de report pour l'instant."},
+{"k":"À LA PRÉSIDENCE","big":"22 sur 33","txt":"Au 27 novembre, 22 des 33 candidats inscrits avaient déposé leur dossier, selon le CEP cité par Le Nouvelliste."},
+{"k":"LE CASSE-TÊTE","big":"22 documents","txt":"Une pièce manquante peut rendre un dossier irrecevable. Des candidats dénoncent des retards à la DCPJ et à la CSCCA."},
+{"k":"ET APRÈS ?","big":"11 janvier 2027","txt":"Publication de la liste définitive des candidats. Premier tour prévu le 18 juillet 2027."}],
+"final":{"q":"Selon vous, combien de candidats à la présidence seront retenus ?","opts":["Plus de 25","Entre 15 et 25","Moins de 15"],"suite":true}}

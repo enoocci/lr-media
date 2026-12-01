@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":20,
+"hook":{"big":"Les États-Unis vont perdre des habitants ?","sub":"Une étude publiée ce 1er décembre"},
+"screens":[
+{"k":"L'ÉTUDE","big":"Solde migratoire négatif","txt":"Selon des chercheurs de l'AEI et de Brookings, entre 340 000 et 890 000 personnes de plus quittent le pays qu'elles n'y entrent en 2026."},
+{"k":"LE CALCUL","big":"Population en baisse","txt":"Les naissances dépassent les décès d'environ 500 000. Au scénario médian, cela ne suffit pas : la population reculerait en 2026."},
+{"k":"UNE PREMIÈRE ?","big":"Du jamais-vu depuis 100 ans","txt":"D'habitude, le pays gagne environ 1 million d'immigrés nets par an. Une baisse serait inédite depuis plus d'un siècle."},
+{"k":"ET L'ÉCONOMIE ?","big":"Croissance freinée","txt":"Environ 0,1 à 0,2 point de PIB en moins par an. La Maison-Blanche parle de « migration inverse » et dit que les loyers baissent."}],
+"final":{"q":"Moins d'habitants aux États-Unis, c'est…","opts":["Une bonne nouvelle","Un danger pour l'économie","Trop tôt pour le dire"],"suite":false}}

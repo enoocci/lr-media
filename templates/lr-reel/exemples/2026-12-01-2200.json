@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":85,
+"hook":{"big":"Kyiv frappée en plein jour","sub":"Les ponts de la capitale visés, selon le maire"},
+"screens":[
+{"k":"LES FAITS","big":"Missiles et drones","txt":"Ce 1er décembre, la Russie a frappé Kyiv avec des drones, des missiles de croisière et balistiques : une attaque rare en pleine journée."},
+{"k":"LE BILAN À KYIV","big":"5 morts, plus de 60 blessés","txt":"Selon le maire Vitali Klitschko. Un immeuble d'habitation et un établissement médical ont été touchés."},
+{"k":"LES PONTS","big":"Circulation coupée","txt":"Tous les ponts sur le Dnipro à Kyiv ont été fermés pendant l'alerte. À Tcherkassy, un missile a endommagé un pont sur un barrage."},
+{"k":"ET LA PAIX ?","big":"Les discussions continuent","txt":"Kyiv discute avec Washington et l'Europe de garanties de sécurité. Zelensky avait averti que de nouvelles frappes se préparaient."}],
+"final":{"q":"Selon vous, la paix en Ukraine est…","opts":["Proche","Encore loin","Impossible pour l'instant"],"suite":true}}

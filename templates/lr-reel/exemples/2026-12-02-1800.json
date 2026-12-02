@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":120,
+"hook":{"big":"Arrêtés au Minnesota, expulsés loin","sub":"Une enquête publiée ce 1er décembre"},
+"screens":[
+{"k":"L'OPÉRATION","big":"Environ 3 700 arrestations","txt":"Opération « Metro Surge » de l'ICE au Minnesota, de décembre 2025 à février 2026."},
+{"k":"EN 48 HEURES","big":"Plus de la moitié transférés","txt":"Selon l'enquête de MPR News, du Star Tribune et du Marshall Project, plus de la moitié ont quitté l'État en 48 heures."},
+{"k":"LE RÉSULTAT","big":"Plus de 2 300 expulsés","txt":"Expulsés ou partis du pays. Parmi les transférés rapidement, environ 71 % ont été expulsés."},
+{"k":"LA RÉPONSE","big":"Le DHS conteste","txt":"Le ministère affirme que chaque personne expulsée « a bénéficié d'une procédure régulière »."}],
+"final":{"q":"Transférer vite les personnes arrêtées loin de chez elles, c'est…","opts":["Normal pour expulser","Injuste pour leur défense","Je ne sais pas"],"suite":false}}

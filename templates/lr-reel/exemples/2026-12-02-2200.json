@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":75,
+"hook":{"big":"Élections : le CEP donne plus de temps","sub":"Le délai de dépôt est prolongé"},
+"screens":[
+{"k":"NOUVELLE DATE","big":"Jeudi 10 décembre","txt":"Présidence et législatives : les candidats ont jusqu'au 10 décembre pour déposer leurs pièces au CEP."},
+{"k":"AVANT","big":"Lundi 30 novembre","txt":"C'était la date limite prévue. Le CEP l'a repoussée de dix jours."},
+{"k":"EN LOCAL","big":"Jusqu'au 30 décembre","txt":"Les candidats aux collectivités territoriales ont jusqu'au 30 décembre pour finaliser leurs formalités."},
+{"k":"LE VOTE","big":"18 juillet 2027","txt":"La date du premier tour de la présidentielle et des législatives ne change pas."}],
+"final":{"q":"Ce report de dix jours, c'est…","opts":["Une bonne chose","Un mauvais signe","Ça ne change rien"],"suite":true}}

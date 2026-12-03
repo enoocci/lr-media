@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":45,
+"hook":{"big":"ICE : des agents formés en accéléré","sub":"Le constat sévère de l'inspection du DHS"},
+"screens":[
+{"k":"LE RAPPORT","big":"Publié ce mercredi","txt":"L'inspection générale du ministère de la Sécurité intérieure a examiné la formation des agents recrutés en masse par l'ICE."},
+{"k":"SANS EXPÉRIENCE","big":"De 543 à environ 300 h","txt":"Pour les recrues sans passé policier, la formation de base est passée de 72 à 42 jours."},
+{"k":"EN LIGNE","big":"32 essais pour un test","txt":"Les recrues déjà policières ont suivi un cours virtuel. Certaines l'ont fini en moins de deux heures."},
+{"k":"LE VERDICT","big":"« Un échec catastrophique »","txt":"C'est ainsi qu'un instructeur, cité dans le rapport, qualifie ces formations raccourcies."}],
+"final":{"q":"Former plus vite les agents de l'ICE, c'est…","opts":["Nécessaire pour expulser","Dangereux","Je ne sais pas"],"suite":false}}

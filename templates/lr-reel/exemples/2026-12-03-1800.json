@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":50,
+"hook":{"big":"Carrefour : l'offensive contre les gangs","sub":"Forces haïtiennes et soldats salvadoriens"},
+"screens":[
+{"k":"DEPUIS MERCREDI","big":"Opération à Carrefour","txt":"Police, armée haïtienne et soldats salvadoriens mènent une opération dans cette commune voisine de Port-au-Prince."},
+{"k":"LE CONTEXTE","big":"Plus de 3 ans sans police","txt":"Selon la PNH, plus aucun policier ne travaillait au commissariat de Carrefour depuis plus de trois ans."},
+{"k":"CE JEUDI","big":"Centrale électrique reprise","txt":"Les autorités annoncent la reprise de la centrale électrique et de la base des garde-côtes."},
+{"k":"LES RENFORTS","big":"Environ 2 500 Salvadoriens","txt":"Déployés en Haïti par le président Nayib Bukele, qui assure sur X : « Nous ne faisons que commencer »."}],
+"final":{"q":"Cette offensive à Carrefour, selon vous…","opts":["Va changer la donne","Ne suffira pas","Trop tôt pour le dire"],"suite":true}}

@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":140,
+"hook":{"big":"Expulsée au Ghana, un juge ordonne son retour","sub":"Elle n'est même pas Ghanéenne"},
+"screens":[
+{"k":"CE JEUDI","big":"Un juge fédéral tranche","txt":"Un juge du Colorado ordonne au gouvernement de faire revenir une Guinéenne expulsée vers le Ghana le 12 octobre."},
+{"k":"QUI EST-ELLE","big":"Aux États-Unis depuis 2001","txt":"Arrivée à 14 ans, mère de trois enfants, sans casier judiciaire. Un juge lui avait accordé une protection contre un renvoi en Guinée."},
+{"k":"L'ARRESTATION","big":"Vitre de sa voiture brisée","txt":"Des agents de l'ICE ont brisé la vitre de sa voiture. Le juge estime qu'elle a été arrêtée illégalement, sans mandat."},
+{"k":"LE MESSAGE","big":"Il interpelle le Congrès","txt":"Le juge qualifie l'ICE d'« unité incontrôlable » et demande au Congrès d'intervenir. Le DHS n'a pas réagi dans l'immédiat."}],
+"final":{"q":"Ce jugement, selon vous…","opts":["Une décision juste","Le juge va trop loin","Je ne sais pas"],"suite":false}}

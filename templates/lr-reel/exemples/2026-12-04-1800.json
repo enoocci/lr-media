@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":40,
+"hook":{"big":"Le Pénitencier national repris par l'armée","sub":"La plus grande prison du pays, vide depuis 2024"},
+"screens":[
+{"k":"ANNONCÉ JEUDI","big":"Les FAd'H sur place","txt":"L'armée d'Haïti dit avoir pris le contrôle du Pénitencier national, à Port-au-Prince."},
+{"k":"LE CONTEXTE","big":"Pris par les gangs en 2024","txt":"La prison avait été attaquée début 2024 lors de l'assaut des gangs sur la capitale. Des milliers de détenus s'étaient évadés."},
+{"k":"ET MAINTENANT","big":"Un « poste avancé »","txt":"Les soldats restent sur place pour poursuivre la sécurisation des lieux, selon l'armée."},
+{"k":"L'OBJECTIF","big":"15 000 militaires","txt":"Le gouvernement veut porter les Forces armées d'Haïti à 15 000 membres en trois ans."}],
+"final":{"q":"La reprise du Pénitencier national, selon vous…","opts":["Un vrai tournant","Un symbole, sans plus","Trop tôt pour le dire"],"suite":true}}

@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":8,
+"hook":{"big":"Trump prêt à un accord sur l'immigration ?","sub":"Les démocrates prennent le Congrès en janvier"},
+"screens":[
+{"k":"CETTE SEMAINE","big":"Trump appelle Schumer","txt":"Le président a joint le chef démocrate du Sénat et évoqué de possibles accords avec le nouveau Congrès."},
+{"k":"À « 60 MINUTES »","big":"« Peut-être trop dur »","txt":"Trump a reconnu que sa politique d'expulsions pourrait être « trop dure »."},
+{"k":"SA PISTE","big":"Là depuis 10 ou 15 ans","txt":"« Trouver un accord pour eux », a-t-il dit, sans préciser qui serait concerné ni à quelles conditions."},
+{"k":"CÔTÉ DÉMOCRATES","big":"Le Dream and Promise Act","txt":"Hakeem Jeffries veut faire voter « immédiatement » ce texte pour les DACA et les bénéficiaires du TPS."}],
+"final":{"q":"Un accord sur l'immigration en 2027 ?","opts":["Oui, c'est possible","Non, trop de blocages","Seulement pour DACA et TPS"],"suite":true}}

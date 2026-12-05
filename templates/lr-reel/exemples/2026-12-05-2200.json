@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":95,
+"hook":{"big":"Artibonite : 22 km de route rouverts","sub":"La Route nationale 5, entre Carnifice et Bassin-Bleu"},
+"screens":[
+{"k":"ANNONCÉ VENDREDI","big":"La FRG dégage la RN5","txt":"La Force de répression des gangs dit avoir rouvert près de 22 km de la Route nationale no 5."},
+{"k":"LE TRONÇON","big":"Carnifice – Bassin-Bleu","txt":"Un axe clé du Haut-Artibonite, sur la route qui mène de Gros-Morne vers Port-de-Paix."},
+{"k":"LE RACKET","big":"6 points d'extorsion supprimés","txt":"Des postes où les gangs bloquaient la circulation et s'en prenaient aux civils, selon la FRG."},
+{"k":"LE VRAI TEST","big":"Reprendre la route","txt":"Rouvrir ne suffit pas : il faudra que camions, tap-taps et marchands puissent y circuler en sécurité."}],
+"final":{"q":"La RN5 rouverte, selon vous…","opts":["Un vrai soulagement","Il faut attendre de voir","Ça ne durera pas"],"suite":true}}

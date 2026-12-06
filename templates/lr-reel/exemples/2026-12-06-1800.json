@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":60,
+"hook":{"big":"Un journaliste russe arrêté par ICE","sub":"Moscou menace de représailles"},
+"screens":[
+{"k":"ARRÊTÉ MERCREDI","big":"Mikhail Akinchenko","txt":"Correspondant de Pervy Kanal, la grande chaîne d'État russe, il est détenu par ICE aux États-Unis."},
+{"k":"CE QUE DIT LE DHS","big":"Une chaîne sanctionnée","txt":"Selon le DHS, travailler pour cette chaîne visée par des sanctions américaines viole la loi. Il reste détenu en attendant sa procédure d'expulsion."},
+{"k":"CE QUE DIT MOSCOU","big":"« Réciprocité »","txt":"Sans libération immédiate, la Russie agira « selon le principe de réciprocité », prévient la diplomate Maria Zakharova."},
+{"k":"LA CRAINTE","big":"La presse américaine visée ?","txt":"Moscou évoque des mesures contre les journalistes américains en Russie, sans préciser lesquelles."}],
+"final":{"q":"Cette arrestation, selon vous…","opts":["L'application de la loi","Un geste politique","Un danger pour la presse"],"suite":true}}

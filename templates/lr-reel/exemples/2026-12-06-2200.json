@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":30,
+"hook":{"big":"Ukraine : « Fixez une date »","sub":"L'Europe et l'OTAN pressent Moscou de négocier"},
+"screens":[
+{"k":"APPEL COMMUN","big":"L'Europe et l'OTAN","txt":"Royaume-Uni, France, Allemagne, Italie et Pologne, avec l'UE, l'OTAN et l'Ukraine, appellent la Russie à négocier sans plus tarder."},
+{"k":"LE MESSAGE","big":"« Convenir d'une date »","txt":"« Nous appelons la Russie à convenir d'une date et à s'engager sérieusement dans les négociations. »"},
+{"k":"CÔTÉ WASHINGTON","big":"Kushner et Witkoff présents","txt":"Les émissaires de Trump ont participé à la réunion. Kushner l'a confirmée, sans reprendre l'appel à fixer une date."},
+{"k":"SUR LE TERRAIN","big":"Kyiv encore frappée","txt":"Nouvelle attaque de missiles balistiques samedi sur la capitale, visée jour après jour cette semaine."}],
+"final":{"q":"La paix en Ukraine, selon vous…","opts":["Possible en 2027","Moscou va bloquer","D'abord un cessez-le-feu"],"suite":true}}

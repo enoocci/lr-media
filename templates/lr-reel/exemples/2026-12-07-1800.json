@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":75,
+"hook":{"big":"Expulsés vers un pays inconnu\u00a0?","sub":"La Cour suprême tranche mercredi"},
+"screens":[
+{"k":"MERCREDI 9 DÉCEMBRE","big":"Audience à la Cour suprême","txt":"Les juges examinent l'affaire DHS c. D.V.D. : les expulsions vers des « pays tiers », qui ne figurent pas dans l'ordre d'expulsion."},
+{"k":"LE PROBLÈME","big":"Des pays sans aucun lien","txt":"Des immigrés peuvent être envoyés dans un pays qui n'est pas le leur et avec lequel ils n'ont aucune attache."},
+{"k":"CE QU'EXIGE LA JUSTICE","big":"Un préavis et un recours","txt":"Un juge fédéral du Massachusetts a jugé la politique illégale sans préavis écrit ni vraie chance de la contester. La cour d'appel l'a confirmé en septembre."},
+{"k":"EN ATTENDANT","big":"Les expulsions continuent","txt":"Le 29 septembre, la Cour suprême a suspendu cette décision : les renvois vers des pays tiers se poursuivent jusqu'au jugement final."}],
+"final":{"q":"Expulser vers un pays tiers, selon vous…","opts":["C'est légal","Il faut un vrai recours","Il faut l'interdire"],"suite":true}}

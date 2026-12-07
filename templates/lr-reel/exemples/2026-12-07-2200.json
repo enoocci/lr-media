@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":20,
+"hook":{"big":"Plus de 1 000 prisonniers échangés ?","sub":"Kyiv espère un accord d'ici la fin de la semaine"},
+"screens":[
+{"k":"L'ANNONCE","big":"« Plus de 1 000 personnes »","txt":"Le responsable ukrainien Kyrylo Budanov espère un échange de prisonniers avec la Russie avant la fin de la semaine."},
+{"k":"LES PRIORITÉS","big":"Blessés, malades, femmes","txt":"Kyiv veut d'abord ramener les captifs détenus le plus longtemps, les blessés ou gravement malades, et les femmes."},
+{"k":"LE DERNIER ÉCHANGE","big":"270 contre 270","txt":"C'était le 23 octobre : 270 captifs rendus de chaque côté. Le prochain serait près de quatre fois plus grand."},
+{"k":"À LONDRES","big":"Des missiles Storm Shadow","txt":"Lors de la visite de Zelensky, le Premier ministre Andy Burnham promet un « paquet important » de missiles dès janvier."}],
+"final":{"q":"Cet échange, selon vous…","opts":["Un pas vers la paix","Un geste humanitaire","Ça ne changera rien"],"suite":true}}

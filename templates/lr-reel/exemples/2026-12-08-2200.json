@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":30,
+"hook":{"big":"Trump menace de couper l'aide à l'Ukraine","sub":"Si l'État fédéral ferme vendredi"},
+"screens":[
+{"k":"LA MENACE","big":"«\u00a0Plus d'aide étrangère\u00a0»","txt":"Sur Truth Social, Donald Trump prévient\u00a0: si les démocrates provoquent un «\u00a0shutdown\u00a0», plus d'aide à l'étranger, «\u00a0y compris à l'Ukraine\u00a0»."},
+{"k":"LES SOLDATS AUSSI","big":"Retrait d'Europe et d'Asie ?","txt":"Il évoque aussi le départ de troupes américaines d'Asie et d'Europe, «\u00a0y compris Ukraine et OTAN\u00a0». Les États-Unis n'ont pas de soldats de combat en Ukraine."},
+{"k":"LA DATE LIMITE","big":"Vendredi 11 décembre","txt":"Le Congrès doit voter un budget d'ici là. Sinon, une fermeture partielle de l'État fédéral commence le 12 décembre."},
+{"k":"AU PENTAGONE","big":"Hegseth prépare le terrain","txt":"Selon la presse américaine, le ministre de la Défense Pete Hegseth envisage d'arrêter l'aide à l'Ukraine en cas de «\u00a0shutdown\u00a0»."}],
+"final":{"q":"Cette menace de Trump, selon vous…","opts":["Une pression sur le Congrès","Un vrai danger pour Kyiv","Elle ne sera pas appliquée"],"suite":true}}

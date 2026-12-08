@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":40,
+"hook":{"big":"Les États-Unis vont perdre des habitants ?","sub":"Une première depuis 1790"},
+"screens":[
+{"k":"LE RAPPORT","big":"Jusqu'à 390 000 habitants en moins","txt":"Selon l'institut Brookings, la population américaine pourrait baisser en 2026 dans le pire scénario. Une première depuis le premier recensement, en 1790."},
+{"k":"POURQUOI","big":"Moins d'immigrés","txt":"Brookings estime que l'immigration pourrait reculer de 340 000 à 890 000 personnes cette année, alors que les naissances sont au plus bas."},
+{"k":"LA MAISON-BLANCHE","big":"«\u00a0Migration inverse\u00a0»","txt":"Pour sa porte-parole Lauren Bis, les expulsions contribuent à faire baisser les loyers et monter les salaires des travailleurs américains."},
+{"k":"LES ÉCONOMISTES","big":"Une croissance plus lente","txt":"Moins d'habitants, c'est moins de consommateurs, avertissent des chercheurs. Cinq États, dont la Californie, perdent déjà des habitants."}],
+"final":{"q":"Moins d'habitants aux États-Unis, selon vous…","opts":["Une bonne nouvelle","Un danger pour l'économie","Ça ne durera pas"],"suite":false}}

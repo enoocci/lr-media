@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":40,
+"hook":{"big":"« Ou ka kouri, men ou pa ka kache »","sub":"Le message de Bukele aux gangs de Carrefour"},
+"screens":[
+{"k":"CE JEUDI, SUR X","big":"« Boucliers humains », accuse Bukele","txt":"Nayib Bukele accuse les gangs de Carrefour d'utiliser des civils pour freiner les forces de sécurité."},
+{"k":"L'ANNONCE","big":"De « nouvelles techniques »","txt":"Le président salvadorien dit vouloir agir avec plus de précision, sans détailler ces méthodes."},
+{"k":"SUR LE TERRAIN","big":"Offensive depuis début décembre","txt":"Soldats salvadoriens et forces haïtiennes mènent l'opération pour reprendre Carrefour aux gangs."},
+{"k":"LES CIVILS","big":"Des familles fuient","txt":"Des habitants quittent la zone. L'accusation de Bukele n'a pas été vérifiée de façon indépendante."}],
+"final":{"q":"À Carrefour, la priorité doit être…","opts":["Protéger les civils","Chasser les gangs","Les deux à la fois"],"suite":true}}

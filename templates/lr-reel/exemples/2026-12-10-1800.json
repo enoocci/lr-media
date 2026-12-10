@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":38,
+"hook":{"big":"30 000 plaintes contre ICE… dans une seule boîte mail","sub":"Ce que révèle l'inspecteur général du DHS"},
+"screens":[
+{"k":"LE RAPPORT","big":"Inspecteur général du DHS","txt":"Il vise le bureau d'ICE qui enquête sur les abus et fautes de ses propres agents."},
+{"k":"LE CHIFFRE","big":"≈ 30 000 e-mails","txt":"Des signalements reçus de janvier à mai 2026, gérés dans une seule boîte de réception."},
+{"k":"LE PROBLÈME","big":"Un suivi défaillant","txt":"D'août 2025 à mai 2026, ICE ne pouvait pas dire de façon fiable combien de plaintes elle avait reçues."},
+{"k":"LA RÉPONSE D'ICE","big":"Recommandations acceptées","txt":"L'agence promet un système centralisé pour enregistrer et suivre chaque plainte."}],
+"final":{"q":"Selon vous, ces plaintes seront-elles enfin suivies ?","opts":["Oui, avec le nouveau système","Seulement en partie","Non, rien ne changera"],"suite":false}}

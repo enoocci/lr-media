@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":20,
+"hook":{"big":"Des centaines de détenus d'ICE en grève de la faim","sub":"Le mouvement s'étend à plusieurs États"},
+"screens":[
+{"k":"LE POINT DE DÉPART","big":"Louisiane, fin novembre","txt":"Le mouvement est parti d'un centre de détention d'ICE en Louisiane, avant de gagner d'autres centres."},
+{"k":"OÙ ?","big":"Au moins 5 États","txt":"Des grèves de la faim sont signalées en Louisiane, au Texas, en Virginie, dans le Wisconsin et dans le New Jersey."},
+{"k":"POURQUOI ?","big":"Les soins médicaux en cause","txt":"Les associations dénoncent une négligence médicale. Selon elles, c'est déjà la 16e grève de la faim de l'année 2026."},
+{"k":"LA RÉPONSE DU DHS","big":"« Trois repas par jour »","txt":"Le DHS a d'abord nié toute grève, puis affirmé que tous les détenus, même en grève, reçoivent trois repas par jour."}],
+"final":{"q":"Ces grèves de la faim vont-elles changer les choses ?","opts":["Oui, les conditions vont s'améliorer","Seulement en partie","Non, rien ne changera"],"suite":false}}

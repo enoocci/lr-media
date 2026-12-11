@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":12,
+"hook":{"big":"Poutine : prendre tout le Donetsk est « inévitable »","sub":"Ce qu'il a dit lors de sa grande conférence de fin d'année"},
+"screens":[
+{"k":"CE JEUDI 10 DÉCEMBRE","big":"Conférence de fin d'année","txt":"Comme chaque année, Vladimir Poutine a répondu aux questions des journalistes et du public, en direct à la télévision."},
+{"k":"SUR LE DONETSK","big":"« La question, c'est le calendrier »","txt":"Il juge « inévitable » la prise complète de la région. Selon lui, l'Ukraine n'en contrôle plus qu'environ 8 %."},
+{"k":"LA FIN DE LA GUERRE ?","big":"Aucun calendrier","txt":"Le président russe n'a donné aucune date pour la fin des combats, malgré les discussions menées sous l'égide des États-Unis."},
+{"k":"FACE À L'EUROPE","big":"Kaliningrad renforcé","txt":"Il promet de renforcer la présence militaire russe dans l'enclave de Kaliningrad, tout en disant ne pas vouloir attaquer l'Europe."}],
+"final":{"q":"Après ce discours, la paix en Ukraine vous semble…","opts":["Plus proche","Toujours aussi lointaine","Impossible pour l'instant"],"suite":true}}

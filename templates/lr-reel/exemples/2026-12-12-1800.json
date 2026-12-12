@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":100,
+"hook":{"big":"Deux trêves pour les fêtes en Ukraine","sub":"Annoncées par Trump après ses appels"},
+"screens":[
+{"k":"QUAND ?","big":"31 déc. → 2 janv.","txt":"Une première trêve pour le Nouvel An. Puis une seconde du 6 au 8 janvier, pour le Noël orthodoxe."},
+{"k":"QUI L'A PROPOSÉE ?","big":"Poutine, selon le Kremlin","txt":"Moscou affirme que Trump a soutenu l'idée. Trump a ensuite appelé Zelensky."},
+{"k":"EN PLUS","big":"3 404 prisonniers à échanger","txt":"1 702 de chaque côté, selon Trump. L'échange est attendu la semaine prochaine."},
+{"k":"PRUDENCE","big":"Des trêves déjà violées","txt":"Les trêves précédentes ont surtout échoué, chaque camp accusant l'autre de violations."}],
+"final":{"q":"Ces trêves des fêtes vont-elles tenir ?","opts":["Oui, jusqu'au bout","En partie seulement","Non, pas du tout"],"suite":false}}

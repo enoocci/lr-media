@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":4,
+"hook":{"big":"TPS des Vénézuéliens : la Cour suprême freine","sub":"Les protections restent suspendues"},
+"screens":[
+{"k":"LA DÉCISION","big":"Une pause temporaire","txt":"Vendredi, la Cour suprême a suspendu une décision qui pouvait rétablir le TPS des Vénézuéliens."},
+{"k":"CE QU'AVAIT DIT LA JUSTICE","big":"Fin du TPS jugée illégale","txt":"Mardi, une cour d'appel fédérale avait jugé illégale l'annulation de la prolongation du TPS accordée sous Biden."},
+{"k":"QUI EST CONCERNÉ ?","big":"Des centaines de milliers","txt":"de Vénézuéliens qui bénéficiaient du TPS aux États-Unis."},
+{"k":"ET MAINTENANT ?","big":"Rendez-vous le 18 décembre","txt":"Les défenseurs du TPS ont jusqu'à cette date pour répondre. La Cour tranchera ensuite."}],
+"final":{"q":"La Cour suprême va-t-elle maintenir la suspension ?","opts":["Oui","Non","Trop tôt pour le dire"],"suite":false}}

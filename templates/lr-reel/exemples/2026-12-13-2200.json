@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":55,
+"hook":{"big":"G20 à Miami : Poutine invité, Zelensky sous pression","sub":"Trump : « Il faut faire un deal »"},
+"screens":[
+{"k":"LE SOMMET","big":"Le G20 chez Trump","txt":"Donald Trump accueille le sommet du G20 dans son complexe de golf de Doral, près de Miami."},
+{"k":"POUTINE","big":"En visio, pas en personne","txt":"Le Kremlin confirme : Poutine participera à distance. Sergueï Lavrov conduira la délégation russe sur place."},
+{"k":"TRUMP À ZELENSKY","big":"« Faites un deal »","txt":"« La Russie est un très grand pays. L'Ukraine ne l'est pas », a déclaré Trump samedi."},
+{"k":"LA RÉPONSE DE KYIV","big":"Pas de retour de Moscou","txt":"Zelensky met en garde ses alliés contre un retour de la Russie sur la scène internationale."}],
+"final":{"q":"Poutine avait-il sa place au G20 ?","opts":["Oui, pour négocier","Non, pas avant la paix","Seulement en visio"],"suite":true}}

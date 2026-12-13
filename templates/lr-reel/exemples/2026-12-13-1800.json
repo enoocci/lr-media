@@ -1,0 +1,8 @@
+{"theme":"dark","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":75,
+"hook":{"big":"Carrefour : des milliers d'habitants évacués par la mer","sub":"Pris entre les gangs et l'offensive"},
+"screens":[
+{"k":"CE SAMEDI","big":"Évacués en bateau","txt":"Des milliers d'habitants de Carrefour ont été conduits par bateau jusqu'au port de Port-au-Prince."},
+{"k":"L'OFFENSIVE","big":"Depuis le 2 décembre","txt":"Police haïtienne et soldats salvadoriens tentent de reprendre Carrefour aux gangs."},
+{"k":"LES DÉPLACÉS","big":"Plus de 2 800 en 9 jours","txt":"Entre le 1er et le 9 décembre, avant cette évacuation, selon l'OIM."},
+{"k":"L'AIDE","big":"« Largement insuffisante »","txt":"Selon l'ONU. Le gouvernement annonce environ 15 000 kits alimentaires pour les familles."}],
+"final":{"q":"Selon vous, Carrefour sera-t-il libéré des gangs ?","opts":["Oui, bientôt","Pas avant longtemps","Les civils paient le prix"],"suite":true}}

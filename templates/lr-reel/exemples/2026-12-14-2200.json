@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":12,
+"hook":{"big":"3 000 $ pour partir avant Noël","sub":"Le message de l'ICE aux sans-papiers"},
+"screens":[
+{"k":"DIMANCHE SUR X","big":"« La liste des gentils »","txt":"L'ICE publie un Père Noël en tenue tactique : « Get on the Nice List this Christmas »."},
+{"k":"L'OFFRE","big":"3 000 $","txt":"Une « prime de départ » versée à ceux qui quittent les États-Unis via l'application CBP Home."},
+{"k":"EN PLUS","big":"Billet d'avion gratuit","txt":"Le voyage vers le pays d'origine est payé à part. La prime est versée une fois le départ confirmé."},
+{"k":"AVANT","big":"2 600 $ cette année","txt":"Le montant remonte au niveau de l'offre des fêtes de décembre 2025."}],
+"final":{"q":"Cette prime de 3 000 $, selon vous…","opts":["Une vraie chance","Une pression déguisée","Elle ne changera rien"],"suite":false}}

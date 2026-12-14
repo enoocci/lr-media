@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":82,
+"hook":{"big":"G20 à Miami : Poutine à l'écran, Zelensky absent","sub":"Le sommet s'est ouvert ce lundi"},
+"screens":[
+{"k":"LE SOMMET","big":"14 et 15 décembre","txt":"Donald Trump accueille le G20 dans son complexe de golf de Doral, près de Miami."},
+{"k":"LA RUSSIE","big":"Poutine en vidéo","txt":"Il n'a pas fait le voyage. Sergueï Lavrov dirige la délégation russe sur place."},
+{"k":"L'UKRAINE","big":"Zelensky pas invité","txt":"Selon Trump, l'Ukraine n'est pas membre du G20."},
+{"k":"LONDRES","big":"« Condamner sans équivoque »","txt":"Le Premier ministre britannique restera dans la salle pendant le discours de Poutine pour dénoncer l'invasion."}],
+"final":{"q":"Poutine au G20, même en vidéo…","opts":["Normal, il faut parler","Inacceptable sans la paix","Zelensky aurait dû être là"],"suite":true}}

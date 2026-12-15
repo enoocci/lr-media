@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":28,
+"hook":{"big":"Un cœur sur Teams suffisait pour arrêter","sub":"Des agents de l'ICE témoignent devant un juge"},
+"screens":[
+{"k":"LUNDI, SAN FRANCISCO","big":"Au tribunal fédéral","txt":"Deux agents de l'ICE témoignent à la demande du juge Vince Chhabria, après des arrestations en novembre."},
+{"k":"LA MÉTHODE","big":"Un cœur = feu vert","txt":"Ils envoyaient la photo d'une pièce d'identité dans un chat Microsoft Teams. Un cœur en réponse suffisait pour arrêter."},
+{"k":"LES MANDATS","big":"Signés après coup","txt":"Selon ABC7, un mandat a été signé environ trois minutes après une arrestation."},
+{"k":"L'ICE RÉPOND","big":"« Pas la couleur de peau »","txt":"L'agence affirme cibler les personnes en situation irrégulière, pas leur origine. L'audience reprend mercredi."}],
+"final":{"q":"Arrêter sur un simple émoji, selon vous…","opts":["Un scandale","Une procédure comme une autre","Attendons le jugement"],"suite":true}}

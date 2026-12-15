@@ -1,0 +1,8 @@
+{"theme":"dark","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":30,
+"hook":{"big":"Carrefour : 297 morts en neuf jours","sub":"Le bilan de l'ONU sur l'offensive anti-gangs"},
+"screens":[
+{"k":"LE BILAN","big":"297 tués, 150 blessés","txt":"Du 2 au 10 décembre à Carrefour, selon le service des droits de l'homme de l'ONU en Haïti. Le vrai bilan serait plus élevé."},
+{"k":"L'OFFENSIVE","big":"Police et soldats salvadoriens","txt":"La Police nationale d'Haïti et des troupes envoyées par le Salvador tentent de reprendre Carrefour aux gangs."},
+{"k":"LES DÉPLACÉS","big":"Plus de 16 000","txt":"Habitants de Carrefour ont fui leur maison, selon l'ONU (chiffre au 13 décembre)."},
+{"k":"VOLKER TÜRK (ONU)","big":"Une enquête demandée","txt":"Le chef des droits de l'homme de l'ONU : la protection de la vie humaine doit primer dans ces opérations."}],
+"final":{"q":"Face aux gangs, la priorité selon vous…","opts":["Frapper fort et vite","Protéger d'abord les civils","Les deux à la fois"],"suite":true}}

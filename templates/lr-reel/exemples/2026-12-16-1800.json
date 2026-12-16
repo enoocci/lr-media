@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":20,
+"hook":{"big":"Des juges accusent l'ICE de mentir","sub":"Faux témoignages, faux documents"},
+"screens":[
+{"k":"L'ENQUÊTE DE L'AP","big":"Plus de 40 cas","txt":"Depuis début 2025, des juges fédéraux ont conclu que des agents de l'ICE avaient donné de fausses informations, selon l'Associated Press."},
+{"k":"OREGON","big":"« Il a menti »","txt":"Le juge Mustafa Kasubhai : un agent a menti dans un document officiel pour faire croire à une arrestation avec mandat."},
+{"k":"NEW YORK","big":"Des documents falsifiés","txt":"En octobre, le juge Gary Brown a conclu que des agents de l'ICE avaient falsifié des documents officiels."},
+{"k":"LA CONSÉQUENCE","big":"La confiance perdue","txt":"En Oregon, le juge ne présume plus que l'ICE dit vrai : « Cette présomption ne tient plus »."}],
+"final":{"q":"Un agent qui ment au tribunal, il faut…","opts":["Le sanctionner","Libérer la personne arrêtée","Les deux"],"suite":false}}

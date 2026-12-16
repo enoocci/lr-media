@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":30,
+"hook":{"big":"Plus de 2 000 prisonniers échangés","sub":"Le plus grand échange de la guerre"},
+"screens":[
+{"k":"15 ET 16 DÉCEMBRE","big":"1 002 de chaque côté","txt":"500 le premier jour, 502 le second. L'Ukraine et la Russie ont fait l'échange au Belarus."},
+{"k":"LES ENVOYÉS DE TRUMP","big":"Witkoff et Kushner","txt":"Les émissaires américains étaient présents à la frontière entre l'Ukraine et le Belarus."},
+{"k":"ET ENSUITE ?","big":"Environ 700 de plus","txt":"Un nouvel échange de chaque côté est envisagé avant la fin de l'année, selon le négociateur ukrainien Davyd Arakhamia."},
+{"k":"AU MÊME MOMENT","big":"7 morts à Kyiv","txt":"Mardi, pendant l'échange, des missiles russes ont frappé la capitale ukrainienne, selon les autorités locales."}],
+"final":{"q":"Ces échanges, un pas vers la paix ?","opts":["Oui, un vrai signal","Non, la guerre continue","Seulement pour les fêtes"],"suite":true}}

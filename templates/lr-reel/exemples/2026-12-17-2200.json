@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":64,
+"hook":{"big":"30 000 déplacés en deux semaines","sub":"Port-au-Prince et Carrefour fuient la violence"},
+"screens":[
+{"k":"DEPUIS LE 30 NOVEMBRE","big":"Plus de 30 000 personnes","txt":"ont fui les violences armées dans la région de Port-au-Prince, selon un bilan partiel de l'ONU."},
+{"k":"EN TROIS JOURS","big":"Presque le double","txt":"Le précédent bilan de l'ONU, le 13 décembre, faisait état de près de 17 000 déplacés."},
+{"k":"À CARREFOUR","big":"90 % des écoles fermées","txt":"Plus de 127 000 enfants sont privés de cours, selon l'ONU (bilan au 14 décembre)."},
+{"k":"OPÉRATION ANTI-GANGS","big":"3 soldats salvadoriens tués","txt":"L'armée du Salvador a annoncé leur mort lors d'affrontements avec des gangs. Le gouvernement haïtien se dit « profondément indigné »."}],
+"final":{"q":"Qui doit aider en priorité les déplacés ?","opts":["L'État haïtien","L'ONU et les ONG","La diaspora"],"suite":true}}

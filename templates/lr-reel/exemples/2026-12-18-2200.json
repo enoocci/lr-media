@@ -1,0 +1,8 @@
+{"theme":"light","series":"MOYEN-ORIENT","music":"music/lr-news-1.mp3","musicStart":48,
+"hook":{"big":"Pétroliers en feu dans le Golfe","sub":"Iran – États-Unis : la guerre du pétrole s'intensifie"},
+"screens":[
+{"k":"EN 24 HEURES","big":"Au moins 8 pétroliers touchés","txt":"Près de Bassora (Irak), de Fujaïrah (Émirats) et dans le détroit d'Ormuz, selon des sources maritimes citées par Reuters."},
+{"k":"LE CONTEXTE","big":"Le blocus américain","txt":"Les États-Unis bloquent les exportations de pétrole iranien. Téhéran s'en prend aux pétroliers de ses voisins du Golfe."},
+{"k":"AU LARGE DE DJIBOUTI","big":"Un pétrolier coulé","txt":"Le Lilac a été frappé par un projectile. 19 marins ont été secourus, plusieurs sont portés disparus."},
+{"k":"QUI EST DERRIÈRE ?","big":"Les Houthis soupçonnés","txt":"Selon des sources de sécurité maritime. Aucun groupe n'a revendiqué cette attaque."}],
+"final":{"q":"Cette crise va-t-elle faire grimper les prix à la pompe ?","opts":["Oui, bientôt","Non","C'est déjà le cas"],"suite":true}}

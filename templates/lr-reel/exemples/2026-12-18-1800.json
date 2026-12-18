@@ -1,0 +1,8 @@
+{"theme":"dark","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":34,
+"hook":{"big":"Plus de départs que d'arrivées","sub":"Les États-Unis perdent des immigrés, du jamais vu depuis des décennies"},
+"screens":[
+{"k":"BUREAU DU RECENSEMENT","big":"−28 344","txt":"C'est le solde migratoire des États-Unis entre juillet 2025 et juillet 2026 : plus de gens sont partis qu'arrivés."},
+{"k":"UN AN PLUS TÔT","big":"+1,3 million","txt":"Le solde était encore largement positif en 2025, après un pic de 2,7 millions en 2024."},
+{"k":"POPULATION","big":"+0,15 % seulement","txt":"La croissance la plus lente jamais enregistrée. Le pays compte environ 342,3 millions d'habitants."},
+{"k":"DANS LES ÉTATS","big":"17 États en baisse","txt":"Plus le district de Columbia : un record depuis 1945. Un an plus tôt, seuls cinq États perdaient des habitants."}],
+"final":{"q":"Pourquoi plus de gens quittent les États-Unis ?","opts":["La politique migratoire","L'économie","Les deux"],"suite":false}}

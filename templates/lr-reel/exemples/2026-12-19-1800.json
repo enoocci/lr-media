@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":102,
+"hook":{"big":"Voyager peut vous bloquer 10 ans","sub":"Nouvelle règle USCIS : advance parole et TPS"},
+"screens":[
+{"k":"DEPUIS LE 18 DÉCEMBRE","big":"Le voyage = un « départ »","txt":"Un voyage à l'étranger avec un advance parole ou une autorisation de voyage TPS compte désormais comme un départ des États-Unis."},
+{"k":"QUI EST CONCERNÉ ?","big":"Plus de 180 jours","txt":"Les personnes qui ont accumulé plus de 180 jours de présence irrégulière risquent une interdiction de retour de 3 ou 10 ans."},
+{"k":"POURQUOI ?","big":"Une décision de justice","txt":"L'USCIS applique une décision de 2026 de la cour d'appel de l'immigration (BIA), qui annule l'ancienne règle."},
+{"k":"EFFET IMMÉDIAT","big":"Dossiers en cours aussi","txt":"La règle vise les demandes en attente ou déposées depuis le 18 décembre. Et dès le 21 décembre, l'ancien formulaire I-131 sera refusé."}],
+"final":{"q":"Avant de voyager avec un advance parole, vous allez…","opts":["Consulter un avocat","Annuler mon voyage","Je ne suis pas concerné"],"suite":false}}

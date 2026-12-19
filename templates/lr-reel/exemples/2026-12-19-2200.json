@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":8,
+"hook":{"big":"Négocier la paix après les fêtes ?","sub":"Ukraine : Zelensky propose Abu Dhabi"},
+"screens":[
+{"k":"LE LIEU","big":"Abu Dhabi","txt":"Zelensky affirme qu'un nouveau cycle de pourparlers Ukraine – États-Unis – Russie pourrait s'y tenir après Noël et le Nouvel An."},
+{"k":"LA CONDITION","big":"Le feu vert de Washington","txt":"Selon lui, la rencontre aura lieu si les États-Unis soutiennent la proposition."},
+{"k":"PENDANT LES FÊTES","big":"3 trêves de 48 h","txt":"Moscou a annoncé trois pauses : Noël, Nouvel An et Noël orthodoxe, à la suite d'une proposition de Donald Trump."},
+{"k":"EN ATTENDANT","big":"Plus d'aide demandée","txt":"Zelensky dit qu'il continuera à demander aux États-Unis plus d'aide militaire et des sanctions plus dures contre la Russie."}],
+"final":{"q":"Ces négociations peuvent-elles mener à la paix ?","opts":["Oui, en 2027","Peut-être","Non"],"suite":true}}

@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":14,
+"hook":{"big":"4 400 réfugiés menacés d'expulsion","sub":"Somaliens sans carte verte : Washington ouvre la voie"},
+"screens":[
+{"k":"VENDREDI 18 DÉCEMBRE","big":"La décision de Rubio","txt":"Le secrétaire d'État Marco Rubio a déclaré expulsables les réfugiés somaliens qui n'ont pas de carte verte."},
+{"k":"COMBIEN ?","big":"Environ 4 400 personnes","txt":"Sur plus de 150 000 Somaliens accueillis comme réfugiés depuis 1991, environ 4 400 n'ont pas obtenu la carte verte."},
+{"k":"LA RAISON INVOQUÉE","big":"La politique étrangère","txt":"Le département d'État évoque de « graves conséquences » pour la politique étrangère américaine et cite la menace terroriste en Somalie."},
+{"k":"ET MAINTENANT ?","big":"Aucun calendrier","txt":"Le DHS peut lancer des procédures d'expulsion. Les titulaires de carte verte et les citoyens américains ne sont pas visés."}],
+"final":{"q":"D'autres réfugiés pourraient-ils être visés ?","opts":["Oui, bientôt","Peut-être","Non"],"suite":true}}

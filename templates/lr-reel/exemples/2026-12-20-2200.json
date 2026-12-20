@@ -1,0 +1,8 @@
+{"theme":"dark","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":22,
+"hook":{"big":"1 373 Haïtiens expulsés en 17 vols","sub":"Ce qu'ils vivent au retour, selon Human Rights Watch"},
+"screens":[
+{"k":"AU 10 DÉCEMBRE","big":"17 vols vers le Cap","txt":"Les États-Unis ont renvoyé 1 373 personnes vers Cap-Haïtien, selon l'OIM et l'Office national de la migration."},
+{"k":"PARMI EUX","big":"18 enfants","txt":"Dont au moins 7 enfants de nationalité américaine, selon Human Rights Watch."},
+{"k":"AU RETOUR","big":"Extorsion et faim","txt":"Des expulsés racontent des rackets aux barrages, un seul repas par jour, et des nuits passées dehors."},
+{"k":"CE QUE DEMANDE HRW","big":"Arrêter les expulsions","txt":"L'ONG appelle Washington à suspendre les renvois et le Congrès à rétablir le TPS pour les Haïtiens."}],
+"final":{"q":"Que faut-il d'abord aux expulsés ?","opts":["Un accueil et des papiers","Un travail","Une aide d'urgence"],"suite":false}}

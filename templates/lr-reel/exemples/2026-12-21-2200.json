@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":66,
+"hook":{"big":"Trêve de Noël dans 3 jours","sub":"Ukraine : les frappes continuent d'ici là"},
+"screens":[
+{"k":"DU 24 AU 26 DÉCEMBRE","big":"Cessez-le-feu","txt":"La Russie s'engage à cesser le feu sur toute la ligne de front et à ne plus frapper en profondeur."},
+{"k":"AU TOTAL","big":"3 trêves","txt":"Noël (24-26 déc.), Nouvel An (31 déc.-2 janv.) et Noël orthodoxe (6-8 janv.), après des contacts menés par Donald Trump."},
+{"k":"CE WEEK-END","big":"Le pont de Crimée visé","txt":"L'Ukraine dit l'avoir de nouveau frappé avec des drones. Le trafic a été suspendu, selon les autorités installées par Moscou."},
+{"k":"LA MISE EN GARDE","big":"Moscou prévient","txt":"La Russie affirme qu'elle répondra à toute violation de la trêve par l'Ukraine."}],
+"final":{"q":"La trêve de Noël sera-t-elle respectée ?","opts":["Oui","En partie","Non"],"suite":true}}

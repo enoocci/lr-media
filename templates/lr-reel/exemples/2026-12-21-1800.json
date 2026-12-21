@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":44,
+"hook":{"big":"Guantánamo : la justice dit stop","sub":"Une juge bloque la détention de migrants sur la base"},
+"screens":[
+{"k":"VENDREDI 18 DÉCEMBRE","big":"Politique annulée","txt":"La juge fédérale Sparkle Sooknanan a jugé illégale la détention à Guantánamo de migrants visés par un ordre d'expulsion."},
+{"k":"LA RAISON","big":"La loi s'arrête à la frontière","txt":"Selon la juge, la loi sur l'immigration n'autorise pas l'ICE à détenir ces migrants hors des États-Unis."},
+{"k":"COMBIEN ?","big":"227 migrants","txt":"Envoyés en détention à Guantánamo entre juin 2025 et février 2026, selon l'Associated Press."},
+{"k":"LA RÉACTION","big":"Le DHS conteste","txt":"Le conseiller juridique du DHS, James Percival, accuse la juge d'« activisme judiciaire »."}],
+"final":{"q":"Selon vous, le gouvernement va…","opts":["Faire appel","Accepter la décision","Chercher un autre lieu"],"suite":true}}

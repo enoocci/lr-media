@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":118,
+"hook":{"big":"6 835 citoyens américains arrêtés par l'ICE","sub":"Le chiffre que le DHS a transmis au Congrès"},
+"screens":[
+{"k":"LE CHIFFRE","big":"6 835 arrestations","txt":"De citoyens américains par l'ICE, selon un courrier du DHS du 16 novembre adressé à des élus démocrates."},
+{"k":"LA PÉRIODE","big":"Environ 18 mois","txt":"Soit à peu près le début du second mandat de Donald Trump, selon CQ Roll Call, qui a consulté le document."},
+{"k":"L'ÉCART","big":"6 sur le site de l'ICE","txt":"Les statistiques publiques de l'ICE ne recensaient que 6 arrestations de citoyens pour l'exercice 2026."},
+{"k":"LA RÉACTION","big":"Des enquêtes promises","txt":"Des élus démocrates annoncent des contrôles. Lou Correa : « Ces chiffres sont stupéfiants »."}],
+"final":{"q":"Que doit faire le Congrès ?","opts":["Ouvrir une enquête","Changer la loi","Rien de plus"],"suite":false}}

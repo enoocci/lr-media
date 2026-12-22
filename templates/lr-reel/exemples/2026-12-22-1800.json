@@ -1,0 +1,8 @@
+{"theme":"dark","series":"HAÏTI · TPS","music":"music/lr-haiti.mp3","musicStart":52,
+"hook":{"big":"TPS Haïti : le Sénat n'a jamais voté","sub":"La loi adoptée par la Chambre va expirer"},
+"screens":[
+{"k":"16 AVRIL 2026","big":"Votée à la Chambre","txt":"La Chambre des représentants adopte la loi H.R. 1689 par 224 voix contre 204 pour redonner le TPS à Haïti."},
+{"k":"CE QU'ELLE PRÉVOIT","big":"TPS jusqu'en 2029","txt":"Le texte obligeait le DHS à désigner Haïti au TPS jusqu'au 20 avril 2029, pour plus de 350 000 Haïtiens selon ses auteurs."},
+{"k":"AU SÉNAT","big":"Aucun vote","txt":"Inscrite au calendrier du Sénat le 21 avril, la loi n'a jamais été mise aux voix. Le Sénat a clos sa session le 20 décembre."},
+{"k":"LE 3 JANVIER","big":"Tout est à refaire","txt":"Un nouveau Congrès siège ce jour-là. Une loi non adoptée expire : elle devra être déposée à nouveau."}],
+"final":{"q":"Selon vous, le nouveau Congrès va…","opts":["Redéposer la loi vite","La laisser de côté","La bloquer encore"],"suite":true}}

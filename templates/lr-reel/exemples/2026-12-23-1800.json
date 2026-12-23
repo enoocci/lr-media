@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":88,
+"hook":{"big":"Pluie de missiles avant la trêve de Noël","sub":"Ukraine, nuit du 22 au 23 décembre"},
+"screens":[
+{"k":"LA NUIT","big":"Près de 30 missiles balistiques","txt":"Tirés sur l'Ukraine depuis mardi soir, selon le président Volodymyr Zelensky."},
+{"k":"LE BILAN","big":"Au moins 14 morts","txt":"Dans plusieurs villes, dont Kyiv et Zaporijjia, et des dizaines de blessés, selon les autorités ukrainiennes."},
+{"k":"À KYIV","big":"Courant, eau et chauffage coupés","txt":"Des infrastructures de la capitale ont été touchées, selon le maire Vitali Klitschko."},
+{"k":"LA TRÊVE","big":"Prévue à 16h01, heure d'Haïti","txt":"Soit 23h01 à Kyiv ce mercredi. Deux autres trêves sont prévues : Nouvel An et Noël orthodoxe."}],
+"final":{"q":"Selon vous, la trêve de Noël va…","opts":["Tenir","Tenir quelques heures","Être violée"],"suite":true}}

@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-1.mp3","musicStart":14,
+"hook":{"big":"Expulsés sans feu vert médical","sub":"Une enquête publiée ce mercredi vise l'ICE"},
+"screens":[
+{"k":"L'ENQUÊTE","big":"Pas toujours de contrôle","txt":"L'ICE ne vérifie pas toujours si un détenu est apte à prendre l'avion, selon KFF Health News et CBS News."},
+{"k":"LES CAS","big":"Malades et expulsés","txt":"Dont une femme de 67 ans souffrant d'hypertension, mise dans un avion sans autorisation médicale."},
+{"k":"EN 2025","big":"31 morts en détention","txt":"Un record depuis 2004 pour l'ICE, selon les décomptes de CBS News et de NPR."},
+{"k":"LA RÉPONSE","big":"Le DHS dément","txt":"« Tous les détenus reçoivent une autorisation médicale avant le voyage », affirme le ministère."}],
+"final":{"q":"Avant une expulsion, un contrôle médical devrait être…","opts":["Obligatoire","Au cas par cas","Pas nécessaire"],"suite":false}}

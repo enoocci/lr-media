@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI","music":"music/lr-haiti.mp3","musicStart":76,
+"hook":{"big":"Carrefour : l'ONU lance un appel urgent","sub":"Combats entre forces de l'ordre et gangs depuis début décembre"},
+"screens":[
+{"k":"L'ALERTE","big":"340 000 personnes","txt":"ont besoin d'une aide urgente, alerte l'ONU après trois semaines d'offensive contre les gangs."},
+{"k":"LE PLAN","big":"60 millions de dollars","txt":"C'est le plan d'urgence lancé par l'ONU pour aider 184 000 personnes touchées par les violences à Carrefour."},
+{"k":"LA FUITE","big":"Plus de 30 000 déplacés","txt":"depuis le 30 novembre, selon l'OIM. Beaucoup ont trouvé refuge à Léogâne, Miragoâne et Petit-Goâve."},
+{"k":"AU QUOTIDIEN","big":"Écoles et hôpitaux à l'arrêt","txt":"Plus de 127 000 enfants privés de cours. L'hôpital de Carrefour est fermé depuis fin novembre, selon l'AFP."}],
+"final":{"q":"Pour Carrefour, la priorité c'est…","opts":["Sécuriser les routes","Soigner les blessés","Nourrir les familles"],"suite":false}}

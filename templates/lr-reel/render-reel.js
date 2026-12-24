@@ -37,11 +37,11 @@ body{width:${W}px;height:${H}px;overflow:hidden;background:${bg};color:${fg};fon
 .pill{font-weight:700;font-size:34px;letter-spacing:.1em;color:#fff;padding:10px 22px;border-radius:8px}
 .red{background:#C3232B}.grn{background:#0E7447}
 .s{position:absolute;left:70px;right:70px;top:300px;bottom:420px;display:flex;flex-direction:column;justify-content:center;opacity:0}
-.hb{font-family:Oswald;font-weight:700;font-size:126px;line-height:1.06;text-transform:uppercase}
+.hb{font-family:Oswald;font-weight:700;font-size:126px;line-height:1.26;text-transform:uppercase}
 .hs{margin-top:34px;font-weight:700;font-size:54px;color:#0E7447;${dark ? 'color:#4FC48A;' : ''}}
 .num{font-weight:700;font-size:32px;color:${mute};letter-spacing:.1em}
 .k{margin-top:18px;align-self:flex-start;font-weight:700;font-size:40px;letter-spacing:.12em;color:#fff;background:#0E7447;padding:8px 20px;border-radius:6px}
-.big{margin-top:30px;font-family:Oswald;font-weight:700;font-size:118px;line-height:1.05;text-transform:uppercase}
+.big{margin-top:30px;font-family:Oswald;font-weight:700;font-size:118px;line-height:1.24;text-transform:uppercase}
 .txt{margin-top:34px;font-weight:600;font-size:56px;line-height:1.25;color:${fg}}
 .q{font-family:Oswald;font-weight:700;font-size:78px;line-height:1.1;margin-bottom:34px;color:${fg}}
 .o{display:flex;gap:24px;align-items:center;font-weight:700;font-size:52px;margin:14px 0;color:${fg}}

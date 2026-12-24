@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":22,
+"hook":{"big":"La trêve de Noël a commencé","sub":"Ukraine–Russie, depuis mercredi 16h01 (heure d'Haïti)"},
+"screens":[
+{"k":"LE CESSEZ-LE-FEU","big":"Négocié par les États-Unis","txt":"C'est la première de trois trêves de 48 heures, entrée en vigueur à 23h01 à Kyiv, selon AP et CBS News."},
+{"k":"LES ACCUSATIONS","big":"Moscou accuse Kyiv","txt":"La Russie dit que l'Ukraine a poursuivi ses attaques. Ces accusations n'ont pas pu être vérifiées de façon indépendante."},
+{"k":"ZELENSKY","big":"« Ne pas retourner à la guerre »","txt":"Le président ukrainien souhaite que le silence dure au-delà des trois trêves."},
+{"k":"LES PROCHAINES","big":"Nouvel An et Noël orthodoxe","txt":"Du 31 décembre au 2 janvier, puis du 6 au 8 janvier. Les Européens se disent prêts à rejoindre les négociations."}],
+"final":{"q":"Selon vous, après les trois trêves…","opts":["La paix avance","La guerre reprend","Trop tôt pour le dire"],"suite":true}}

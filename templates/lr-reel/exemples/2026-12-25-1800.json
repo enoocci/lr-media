@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":60,
+"hook":{"big":"L'ICE doit révéler où sont ses détenus","sub":"Une juge fédérale a tranché la veille de Noël"},
+"screens":[
+{"k":"LA DÉCISION","big":"Une juge suspend l'ICE","txt":"Le 24 décembre, la juge fédérale Allison Burroughs (Massachusetts) a bloqué une politique que l'ICE n'avait jamais annoncée."},
+{"k":"LE PROBLÈME","big":"Effacés du localisateur","txt":"Depuis septembre, les détenus visés par un ordre d'expulsion définitif n'apparaissaient plus dans l'outil de recherche en ligne de l'ICE."},
+{"k":"CE QUI CHANGE","big":"Des milliers de détenus","txt":"doivent réapparaître dans le localisateur pendant toute la durée du procès, selon AP. Aucun ordre d'expulsion n'est annulé."},
+{"k":"POUR LES FAMILLES","big":"locator.ice.gov","txt":"Recherche par nom et pays de naissance, ou par numéro A (A-Number) du proche détenu."}],
+"final":{"q":"Avez-vous déjà eu du mal à localiser un proche détenu ?","opts":["Oui","Non","Je connais quelqu'un"],"suite":false}}

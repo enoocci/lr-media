@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":24,
+"hook":{"big":"Trêve de Noël : 48 h sous tension","sub":"Moscou et Kyiv s'accusent de violations"},
+"screens":[
+{"k":"KYIV ACCUSE","big":"Drones et artillerie","txt":"Selon Zelensky, la Russie a frappé le long de la ligne de front, mais a évité les frappes à longue portée."},
+{"k":"MOSCOU ACCUSE","big":"Accusations croisées","txt":"Le ministère russe de la Défense dénonce des milliers de violations ukrainiennes. Des chiffres invérifiables, selon AP."},
+{"k":"POUTINE","big":"« Violations mineures »","txt":"Pour Vladimir Poutine, la trêve est respectée par les deux camps et il n'y a pas de frappes en profondeur."},
+{"k":"LA SUITE","big":"Prolonger jusqu'au 7 janvier ?","txt":"Kyiv et les Européens le demandent. Prochaine trêve prévue : du 31 décembre au 2 janvier."}],
+"final":{"q":"Ces trêves peuvent-elles mener à la paix ?","opts":["Oui, c'est un début","Non, trop fragile","Il faut une vraie prolongation"],"suite":true}}

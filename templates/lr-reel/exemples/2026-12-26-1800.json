@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":48,
+"hook":{"big":"Fin de la trêve : Kyiv frappée 1 h après","sub":"Missiles balistiques dans la nuit du 25 au 26 décembre"},
+"screens":[
+{"k":"LA TRÊVE","big":"48 heures, puis plus rien","txt":"La trêve de Noël, négociée avec les États-Unis, a expiré le 25 décembre à 23 h 01, heure de Kyiv."},
+{"k":"L'ATTAQUE","big":"« Mettez-vous à l'abri ! »","txt":"Peu après minuit, le maire Vitali Klitschko a annoncé que la capitale était visée par des missiles balistiques."},
+{"k":"LES DÉGÂTS","big":"Eau et courant coupés","txt":"Une infrastructure a été touchée, selon le maire. Des coupures d'eau et d'électricité ont été signalées à Kyiv."},
+{"k":"LA SUITE","big":"Nouvelle trêve le 31 décembre","txt":"Deux autres trêves de 48 h sont prévues : Nouvel An (31 déc.–2 janv.) et Noël orthodoxe (6–8 janv.)."}],
+"final":{"q":"La trêve du Nouvel An sera-t-elle respectée ?","opts":["Oui","Non","Seulement en partie"],"suite":true}}

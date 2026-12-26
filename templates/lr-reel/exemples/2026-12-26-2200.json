@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":30,
+"hook":{"big":"Des avions militaires pour expulser","sub":"Le Pentagone prête ses avions à l'ICE, révèle AP"},
+"screens":[
+{"k":"LE MÉMO","big":"9 vols par semaine","txt":"Selon un accord obtenu par AP, la Défense autorise jusqu'à neuf vols par semaine pour transporter des immigrés sans papiers."},
+{"k":"LA ROUTE","big":"Texas → Honduras","txt":"Les vols vers l'étranger relient Harlingen (Texas) à San Pedro Sula. Le DHS doit les rembourser au Pentagone."},
+{"k":"LES RÈGLES","big":"Avions remplis à 80 %","txt":"Interdits à bord : mineurs, femmes enceintes et personnes souffrant de troubles médicaux ou psychologiques aigus."},
+{"k":"JUSQU'OÙ ?","big":"800 heures de vol","txt":"approuvées jusqu'en septembre 2027. Un autre mémo autorise jusqu'à 5 000 gardes nationaux dans les centres de l'ICE."}],
+"final":{"q":"L'armée doit-elle participer aux expulsions ?","opts":["Oui","Non","Sans opinion"],"suite":false}}

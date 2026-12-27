@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":8,
+"hook":{"big":"Après la trêve, la Russie frappe partout","sub":"Au moins 10 morts en Ukraine en 24 heures"},
+"screens":[
+{"k":"LE BILAN","big":"Au moins 10 morts","txt":"Dont 4 dans la région de Donetsk et 4 dans celle de Kharkiv, selon les autorités régionales."},
+{"k":"EN UNE SEMAINE","big":"1 750 drones","txt":"et près de 1 000 bombes guidées lancés par la Russie, trêve de Noël comprise, selon Volodymyr Zelensky."},
+{"k":"HORS D'UKRAINE","big":"Drones en Moldavie et en Pologne","txt":"Des drones se sont écrasés chez ces deux voisins, selon leurs autorités. Varsovie pense à un drone russe dévié."},
+{"k":"LA SUITE","big":"Nouvelle trêve au Nouvel An","txt":"Une pause de 48 heures est prévue autour du 31 décembre, puis une autre pour le Noël orthodoxe."}],
+"final":{"q":"Qui peut arrêter ces frappes\u00a0?","opts":["Les États-Unis","L'Europe","Personne pour l'instant"],"suite":true}}

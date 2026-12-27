@@ -1,0 +1,8 @@
+{"theme":"light","series":"IMMIGRATION","music":"music/lr-news-2.mp3","musicStart":96,
+"hook":{"big":"Morts en détention ICE : 2026, année noire","sub":"Plus de 30 décès depuis janvier"},
+"screens":[
+{"k":"LE BILAN","big":"Plus de 30 morts","txt":"en détention de l'immigration (ICE) depuis janvier 2026, selon les avis de décès de l'agence."},
+{"k":"DÉCEMBRE","big":"3 morts en 4 jours","txt":"Du 18 au 21 décembre : un Hondurien et un Guatémaltèque en Louisiane, un Mexicain dans le Tennessee."},
+{"k":"EN 6 JOURS","big":"Arrêté le 15, mort le 21","txt":"Le Guatémaltèque, 42 ans, avait été arrêté dans le Tennessee. L'ICE attend l'examen médical sur la cause du décès."},
+{"k":"LE RECORD","big":"Du jamais vu depuis 2004","txt":"2026 est l'année la plus meurtrière dans les centres de l'ICE depuis plus de 20 ans, selon la presse américaine."}],
+"final":{"q":"Faut-il une enquête indépendante sur ces décès\u00a0?","opts":["Oui","Non","Sans opinion"],"suite":false}}

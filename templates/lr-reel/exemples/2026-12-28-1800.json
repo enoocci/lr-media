@@ -1,0 +1,8 @@
+{"theme":"light","series":"HAÏTI · ÉLECTIONS","music":"music/lr-haiti.mp3","musicStart":52,
+"hook":{"big":"Présidentielle : le CEP a fait le tri","sub":"19 candidats retenus sur la liste préliminaire"},
+"screens":[
+{"k":"LA LISTE","big":"19 candidats agréés","txt":"Le Conseil électoral provisoire a publié sa liste préliminaire le dimanche 27 décembre."},
+{"k":"LES ABSENTS","big":"Martelly et Martine Moïse","txt":"ne figurent pas sur la liste, tout comme Claude Joseph, Jocelerme Privert et Jean Ernest Muscadin."},
+{"k":"UNE SEULE FEMME","big":"1 femme sur 19","txt":"Marie Anne Savannah Hadid Savary est la seule candidate retenue à ce stade."},
+{"k":"LA SUITE","big":"Liste définitive le 18 janvier","txt":"Les recours sont possibles. Le premier tour est prévu le 18 juillet 2027."}],
+"final":{"q":"Cette liste vous paraît…","opts":["Juste","Trop sévère","Il faut attendre la liste finale"],"suite":true}}

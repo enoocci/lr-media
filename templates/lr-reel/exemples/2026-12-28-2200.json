@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":104,
+"hook":{"big":"Kyiv dans le noir avant la trêve","sub":"Nouvelles frappes russes ce dimanche"},
+"screens":[
+{"k":"LE BILAN","big":"Au moins 4 morts","txt":"Dont 3 dans une maison à Zaporijjia et 1 dans la région de Jytomyr, selon l'agence AP."},
+{"k":"L'ÉNERGIE","big":"Courant coupé une partie de la journée","txt":"à Kyiv et dans sa région, après des frappes sur le réseau électrique."},
+{"k":"L'ALERTE","big":"Une frappe massive en préparation","txt":"Le renseignement ukrainien et Volodymyr Zelensky disent que la Russie prépare une nouvelle attaque d'ampleur."},
+{"k":"LA SUITE","big":"Trêve de 48 h au Nouvel An","txt":"C'est la deuxième des trois pauses prévues pour les fêtes, sous médiation américaine."}],
+"final":{"q":"La trêve du Nouvel An va-t-elle tenir ?","opts":["Oui","Non","Seulement en partie"],"suite":true}}

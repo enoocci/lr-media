@@ -1,0 +1,8 @@
+{"theme":"dark","series":"CUBA · ÉTATS-UNIS","music":"music/lr-news-1.mp3","musicStart":20,
+"hook":{"big":"Les États-Unis ont frappé Cuba","sub":"L'ONU en réunion d'urgence ce mardi"},
+"screens":[
+{"k":"L'ATTAQUE","big":"Chantier naval de La Havane","txt":"Frappes américaines avant l'aube, lundi 28 décembre, sur un chantier naval et un site militaire."},
+{"k":"LA RAISON INVOQUÉE","big":"« Drones et missiles »","txt":"Donald Trump dit viser un programme d'armes cubain. Il n'a pas fourni de preuves, selon l'agence AP."},
+{"k":"LA RÉPONSE DE CUBA","big":"« Injustifié »","txt":"Le président Miguel Díaz-Canel dément tout programme d'armes offensives contre les États-Unis."},
+{"k":"À L'ONU","big":"Réunion d'urgence","txt":"Le Conseil de sécurité s'est réuni ce mardi à la demande de Cuba. Pour António Guterres, ces frappes violent le droit international."}],
+"final":{"q":"Selon vous, cette crise va…","opts":["Se calmer","S'aggraver","Toucher toute la Caraïbe"],"suite":true}}

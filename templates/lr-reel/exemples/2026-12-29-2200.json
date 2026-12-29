@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":130,
+"hook":{"big":"700 prisonniers contre 700","sub":"Nouvel échange Ukraine–Russie dès mercredi"},
+"screens":[
+{"k":"L'ÉCHANGE","big":"700 de chaque côté","txt":"L'Ukraine et la Russie vont échanger des prisonniers de guerre à partir du mercredi 30 décembre."},
+{"k":"LE BUT","big":"Rentrer pour le Nouvel An","txt":"« 700 héros de plus pourront passer le Nouvel An à la maison », dit le négociateur ukrainien Davyd Arakhamia."},
+{"k":"L'ALERTE","big":"Une frappe massive redoutée","txt":"Volodymyr Zelensky affirme que la Russie prépare une nouvelle attaque d'ampleur."},
+{"k":"LA SUITE","big":"Trêve du Nouvel An","txt":"Une nouvelle pause des combats est prévue à partir de jeudi 31 décembre, jusqu'au 2 janvier."}],
+"final":{"q":"Cet échange peut-il rapprocher la paix ?","opts":["Oui","Non","Pas encore"],"suite":true}}

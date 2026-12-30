@@ -1,0 +1,8 @@
+{"theme":"light","series":"CUBA · ÉTATS-UNIS","music":"music/lr-news-1.mp3","musicStart":4,
+"hook":{"big":"Trump pose ses conditions à Cuba","sub":"Marco Rubio chargé de les transmettre"},
+"screens":[
+{"k":"LES CONDITIONS","big":"« Nos termes »","txt":"Donald Trump dit avoir chargé Marco Rubio de transmettre les conditions des États-Unis à La Havane."},
+{"k":"LES DISCUSSIONS","big":"« Chaque jour, chaque heure »","txt":"Selon Trump, Rubio parle aux dirigeants cubains quotidiennement. Il dit que les échanges se passent « très bien »."},
+{"k":"LE FLOU","big":"Quelles exigences ?","txt":"Trump n'a pas précisé ce que Washington demande à Cuba."},
+{"k":"LA RÉPONSE DE CUBA","big":"La Havane dément","txt":"Cuba nie avoir développé des armes offensives pour attaquer les États-Unis, la raison avancée par Trump pour ses frappes."}],
+"final":{"q":"Selon vous, Cuba va…","opts":["Négocier","Résister","Chercher l'aide de ses alliés"],"suite":true}}

@@ -1,0 +1,8 @@
+{"theme":"dark","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":60,
+"hook":{"big":"Une pluie de missiles avant la trêve","sub":"Ukraine : nuit d'attaques massives ce mercredi"},
+"screens":[
+{"k":"L'ATTAQUE","big":"≈ 350 drones et 55 missiles","txt":"Lancés par la Russie dans la nuit de mardi à mercredi, selon Volodymyr Zelensky."},
+{"k":"DANS LE NOIR","big":"420 000 foyers sans courant","txt":"Coupures d'électricité dans plusieurs régions. Des quartiers de Kyiv privés d'eau et de courant."},
+{"k":"SOUS TERRE","big":"223 mineurs bloqués","txt":"À Kryvyï Rih, la coupure les a piégés au fond de la mine. Ils ont tous été remontés à la surface."},
+{"k":"LA SUITE","big":"Trêve du Nouvel An","txt":"Une pause des combats est prévue de jeudi 31 décembre au 2 janvier. Un échange de 700 prisonniers de chaque côté est prévu mercredi et jeudi."}],
+"final":{"q":"La trêve du Nouvel An va-t-elle tenir ?","opts":["Oui","Non","Pas jusqu'au bout"],"suite":true}}

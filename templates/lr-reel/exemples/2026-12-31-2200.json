@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-2.mp3","musicStart":95,
+"hook":{"big":"La trêve du Nouvel An a commencé","sub":"Ukraine–Russie : 48 heures de pause"},
+"screens":[
+{"k":"LA TRÊVE","big":"48 heures","txt":"De mercredi soir au vendredi 1er janvier au soir, heure de Kyiv. Une pause négociée avec les États-Unis."},
+{"k":"SUR LE FRONT","big":"Elle semble tenir","txt":"Peu de combats signalés ce jeudi. Moscou accuse toutefois Kyiv de violations."},
+{"k":"LES PRISONNIERS","big":"1 400 libérés","txt":"700 de chaque côté, échangés mercredi et jeudi."},
+{"k":"LA SUITE","big":"500 contre 500","txt":"Un nouvel échange est prévu vers le 7 janvier, selon le négociateur ukrainien David Arakhamia."}],
+"final":{"q":"Selon vous, la paix viendra-t-elle en 2027 ?","opts":["Oui","Non","Peut-être"],"suite":true}}

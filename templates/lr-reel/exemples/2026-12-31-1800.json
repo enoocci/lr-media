@@ -1,0 +1,8 @@
+{"theme":"dark","series":"CUBA · ÉTATS-UNIS","music":"music/lr-news-1.mp3","musicStart":12,
+"hook":{"big":"« Envisagez de quitter Cuba »","sub":"Nouvelle alerte de l'ambassade américaine"},
+"screens":[
+{"k":"L'ALERTE","big":"Rester discret","txt":"L'ambassade des États-Unis à La Havane demande aux Américains de limiter leur visibilité en public et d'envisager de partir."},
+{"k":"LA MENACE","big":"« Attaque écrasante »","txt":"Donald Trump promet de répondre avec force si Cuba riposte aux frappes américaines."},
+{"k":"LES VOLS","big":"L'aéroport reste ouvert","txt":"Certains vols ont repris à La Havane. Plusieurs compagnies avaient suspendu leurs vols après les frappes."},
+{"k":"À LA HAVANE","big":"Rassemblements","txt":"Des manifestants ont marché vers l'ambassade américaine. Cuba juge les frappes illégales."}],
+"final":{"q":"Selon vous, cette alerte annonce…","opts":["De nouvelles frappes","Une simple précaution","Des négociations"],"suite":true}}

@@ -1,0 +1,8 @@
+{"theme":"dark","series":"CUBA · ÉTATS-UNIS","music":"music/lr-news-2.mp3","musicStart":40,
+"hook":{"big":"Cuba\u00a0: «\u00a0prête au dialogue\u00a0»","sub":"Raúl Castro appelle à l'unité pour 2027"},
+"screens":[
+{"k":"RAÚL CASTRO","big":"«\u00a0Unis, nous surmonterons\u00a0»","txt":"À 95 ans, l'ancien président appelle les Cubains à l'unité dans son message du Nouvel An, sans citer directement les frappes américaines."},
+{"k":"LE DIALOGUE","big":"«\u00a0Sérieux et responsable\u00a0»","txt":"La Havane se dit ouverte à un dialogue avec Washington, à condition que les États-Unis respectent sa souveraineté."},
+{"k":"DONALD TRUMP","big":"«\u00a0Ils vont partir\u00a0»","txt":"C'est ce que pense Trump de la famille Castro. Il n'exclut pas de nouvelles frappes si les discussions échouent."},
+{"k":"À LA HAVANE","big":"Canons antiaériens","txt":"Des canons antiaériens étaient postés dans le centre de La Havane pour le passage à 2027."}],
+"final":{"q":"Selon vous, 2027 sera l'année…","opts":["Du dialogue","De l'escalade","Du statu quo"],"suite":true}}

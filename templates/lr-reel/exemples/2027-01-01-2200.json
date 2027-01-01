@@ -1,0 +1,8 @@
+{"theme":"light","series":"UKRAINE","music":"music/lr-news-1.mp3","musicStart":60,
+"hook":{"big":"Nouvel An sous trêve","sub":"Ukraine–Russie : une pause fragile"},
+"screens":[
+{"k":"LA TRÊVE","big":"Elle semble tenir","txt":"Pas d'attaque massive signalée pour le passage à 2027, selon les premiers bilans."},
+{"k":"LES ACCUSATIONS","big":"Chaque camp accuse l'autre","txt":"Moscou et Kyiv se reprochent des centaines de violations le long de la ligne de front."},
+{"k":"À KHARKIV","big":"Un civil tué","txt":"Selon le maire, un drone russe a frappé une voiture pendant la trêve."},
+{"k":"LA SUITE","big":"6 au 8 janvier","txt":"Une troisième trêve est prévue pour le Noël orthodoxe, et un échange de 500 prisonniers de chaque côté vers le 7 janvier."}],
+"final":{"q":"Selon vous, ces trêves mènent…","opts":["À la paix","À rien","À une pause plus longue"],"suite":true}}
